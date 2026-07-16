@@ -1,0 +1,25 @@
+
+## Undo_Expention_of_Data.py
+Label Studio JSON
+        +
+Expanded Images
+        ↓
+Undo image expansion
+        ↓
+Convert annotations to polygons
+        ↓
+Save YOLO segmentation labels
+        ↓
+Create image augmentations
+        
+
+## Split_Data.py
+
+Rename every pair
+randomly (Random Shuffle)
+        ↓
+Split into train/val
+        ↓
+Generate data.yaml
+        ↓
+Ready for YOLO segmentation training

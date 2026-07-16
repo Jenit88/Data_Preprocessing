@@ -1,0 +1,6 @@
+﻿images/
+Split_Data/
+expand_images/
+
+__pycache__/
+*.pyc
